@@ -1,0 +1,11 @@
+{
+ "counts": {
+  "certs.tsv.gz": 408,
+  "drivers.tsv.gz": 7011,
+  "hashes-full.tsv.gz": 1190237,
+  "hashes-new.tsv.gz": 0,
+  "network.jsonl.gz": 1850
+ },
+ "drop_at": "2026-12-08T09:19:39+00:00",
+ "mb_full_at": "2026-12-08T09:19:39+00:00"
+}
