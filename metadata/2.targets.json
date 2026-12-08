@@ -1,0 +1,39 @@
+{
+ "signatures": [
+  {
+   "keyid": "19d13f9fdf22817e210e17c921c1e7c6ccd536cacec116b400dddc8a9fb2c07d",
+   "sig": "2b97afb9e1e9d64f83ba48ab48b9a02638e11cf22a1aee67290f0f683199fe6be4108259879110a38d2fe2eff0487463ae2fec7359cdca204b1250cb34ecde03"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "delegations": {
+   "keys": {
+    "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a": {
+     "keytype": "ed25519",
+     "keyval": {
+      "public": "d3e3b9895797c0476e84368556ed46c664e61fc71ab01d4a11ce863daac21154"
+     },
+     "scheme": "ed25519"
+    }
+   },
+   "roles": [
+    {
+     "keyids": [
+      "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a"
+     ],
+     "name": "bases",
+     "paths": [
+      "bases/*"
+     ],
+     "terminating": true,
+     "threshold": 1
+    }
+   ]
+  },
+  "expires": "2027-12-08T09:14:53Z",
+  "spec_version": "1.0.31",
+  "targets": {},
+  "version": 2
+ }
+}
