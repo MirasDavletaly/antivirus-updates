@@ -1,0 +1,64 @@
+{
+ "signatures": [
+  {
+   "keyid": "19d13f9fdf22817e210e17c921c1e7c6ccd536cacec116b400dddc8a9fb2c07d",
+   "sig": "7537303228b1ee52f7cb3ae0e6f3b15c48a96518205269b67b3269ee3d1d27556b3910aa953284e1d2b32dec3579dd9bc720c6c3287565689ffe03407bc3f207"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "delegations": {
+   "keys": {
+    "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a": {
+     "keytype": "ed25519",
+     "keyval": {
+      "public": "d3e3b9895797c0476e84368556ed46c664e61fc71ab01d4a11ce863daac21154"
+     },
+     "scheme": "ed25519"
+    }
+   },
+   "roles": [
+    {
+     "keyids": [
+      "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a"
+     ],
+     "name": "bases",
+     "paths": [
+      "bases/*"
+     ],
+     "terminating": true,
+     "threshold": 1
+    }
+   ]
+  },
+  "expires": "2027-12-08T13:50:12Z",
+  "spec_version": "1.0.31",
+  "targets": {
+   "channels/stable.json": {
+    "hashes": {
+     "sha256": "2f206261f6e5912805720038efea43fa10477ab1fe650f6ee241001bb1e13a1d"
+    },
+    "length": 23
+   },
+   "releases/0.2.0.json": {
+    "hashes": {
+     "sha256": "65caae79d08ac8248bb41fdf76b05ba2ef69d420b382ac6d240bc233702c9e24"
+    },
+    "length": 29872
+   },
+   "releases/0.2.1.json": {
+    "hashes": {
+     "sha256": "dc718cbbdc8eea11c13567ae6fd957d79f80a76011b5ef7293b5bd14a71f1f48"
+    },
+    "length": 35358
+   },
+   "releases/0.2.2.json": {
+    "hashes": {
+     "sha256": "52f7ec3c56a99976cd1ccf4704ee56ae23e61680adf0ed8d72c824a9a1bb5707"
+    },
+    "length": 35846
+   }
+  },
+  "version": 5
+ }
+}
