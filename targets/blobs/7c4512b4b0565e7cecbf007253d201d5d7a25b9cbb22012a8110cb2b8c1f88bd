@@ -1,0 +1,46 @@
+Antivirus includes the third-party components listed below. Each is distributed under its own license;
+the license texts are in the "licenses" folder next to this file.
+
+Qt for Python (PySide6, shiboken6) and the Qt libraries are used under the GNU LGPL v3. They are separate files in
+_internal\PySide6 and _internal\shiboken6: you may replace them with your own modified versions. Source code:
+https://code.qt.io/cgit/pyside/pyside-setup.git and https://download.qt.io/official_releases/qt/
+Licenses of the components bundled inside Qt: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+dissect.ntfs and dissect.cim are licensed under the GNU AGPL v3 or later; their source code is at the URLs below.
+
+Python 3.12.10 - PSF License (with the licenses of OpenSSL, libffi, zlib, SQLite and other components of the Windows build) - https://www.python.org/downloads/source/
+cffi 2.1.1 - MIT-0 - https://github.com/python-cffi/cffi
+cryptography 51.0.1 - Apache-2.0 OR BSD-3-Clause - https://github.com/pyca/cryptography/
+dissect.cim 3.13 - AGPL-3.0-or-later - https://github.com/fox-it/dissect.cim
+dissect.cstruct 4.7 - Apache-2.0 - https://github.com/fox-it/dissect.cstruct
+dissect.ntfs 3.16 - AGPL-3.0-or-later - https://github.com/fox-it/dissect.ntfs
+dissect.util 3.24 - Apache-2.0 - https://github.com/fox-it/dissect.util
+packaging 26.4 - Apache-2.0 OR BSD-2-Clause - https://github.com/pypa/packaging
+pefile 2024.8.26 - MIT - https://github.com/erocarrera/pefile
+psutil 7.2.2 - BSD-3-Clause - https://github.com/giampaolo/psutil
+PySide6_Essentials 6.12.1 - LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only - https://code.qt.io/cgit/pyside/pyside-setup.git/
+pywin32 312 - PSF - https://github.com/mhammond/pywin32
+securesystemslib 1.6.0 - MIT - https://github.com/secure-systems-lab/securesystemslib
+setuptools 84.2.1 - MIT - https://github.com/pypa/setuptools
+shiboken6 6.12.1 - LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only - https://code.qt.io/cgit/pyside/pyside-setup.git/
+tuf 7.0.1 - Apache-2.0 OR MIT - https://github.com/theupdateframework/python-tuf
+urllib3 2.8.0 - MIT - https://github.com/urllib3/urllib3
+yara-python 4.5.4 - Apache 2.0 - https://github.com/VirusTotal/yara-python
+
+avnative (part of this program, written in Rust) contains:
+Rust standard library - MIT OR Apache-2.0 - https://github.com/rust-lang/rust
+MinGW-w64 runtime and libgcc - GPL-3.0 with the GCC Runtime Library Exception 3.1 - https://www.mingw-w64.org/
+heck 0.5.0 (Rust crate) - MIT OR Apache-2.0 - https://github.com/withoutboats/heck
+libc 0.2.191 (Rust crate) - MIT OR Apache-2.0 - https://github.com/rust-lang/libc
+once_cell 1.21.4 (Rust crate) - MIT OR Apache-2.0 - https://github.com/matklad/once_cell
+portable-atomic 1.15.0 (Rust crate) - Apache-2.0 OR MIT - https://github.com/taiki-e/portable-atomic
+proc-macro2 1.0.107 (Rust crate) - MIT OR Apache-2.0 - https://github.com/dtolnay/proc-macro2
+pyo3 0.30.1 (Rust crate) - MIT OR Apache-2.0 - https://github.com/pyo3/pyo3
+pyo3-build-config 0.30.1 (Rust crate) - MIT OR Apache-2.0 - https://github.com/pyo3/pyo3
+pyo3-ffi 0.30.1 (Rust crate) - MIT OR Apache-2.0 - https://github.com/pyo3/pyo3
+pyo3-macros 0.30.1 (Rust crate) - MIT OR Apache-2.0 - https://github.com/pyo3/pyo3
+pyo3-macros-backend 0.30.1 (Rust crate) - MIT OR Apache-2.0 - https://github.com/pyo3/pyo3
+quote 1.0.47 (Rust crate) - MIT OR Apache-2.0 - https://github.com/dtolnay/quote
+syn 3.0.10 (Rust crate) - MIT OR Apache-2.0 - https://github.com/dtolnay/syn
+target-lexicon 0.13.6 (Rust crate) - Apache-2.0 WITH LLVM-exception - https://github.com/bytecodealliance/target-lexicon
+unicode-ident 1.0.27 (Rust crate) - (MIT OR Apache-2.0) AND Unicode-3.0 - https://github.com/dtolnay/unicode-ident
