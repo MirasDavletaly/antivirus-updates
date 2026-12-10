@@ -3,9 +3,9 @@
   "certs.tsv.gz": 408,
   "drivers.tsv.gz": 7011,
   "hashes-full.tsv.gz": 1190237,
-  "hashes-new.tsv.gz": 3631,
-  "network.jsonl.gz": 1848
+  "hashes-new.tsv.gz": 4914,
+  "network.jsonl.gz": 1847
  },
- "drop_at": "2026-12-09T11:41:32+00:00",
+ "drop_at": "2026-12-10T19:52:43+00:00",
  "mb_full_at": "2026-12-08T09:19:39+00:00"
 }
