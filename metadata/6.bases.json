@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a",
-   "sig": "04dfbe80da13f00329b0860750edb0d894a7a966b8ed7b775030463bc8673677d377701a3efd6ab89b752943935af0c6228140b044904010fff4145cb13be30e"
+   "sig": "b99d2522274a1c7381d7a0b845d860137434b39aac5fb0a3ccdfa0d50383b4f4a5565056f9adcba706d418883cf195b1d7d1daa81265ccbd419402be0be96c00"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2026-12-17T03:20:01Z",
+  "expires": "2026-12-18T10:23:48Z",
   "spec_version": "1.0.31",
   "targets": {
    "bases/certs.tsv.gz": {
@@ -30,15 +30,15 @@
    },
    "bases/hashes-new.tsv.gz": {
     "hashes": {
-     "sha256": "936e50852d8f442e4fd4a27b2ba60274338f2a1396eb5cf0c5fb98817938841a"
+     "sha256": "cb437a2ac4db24bc4ac1a5eb48a865b7d28087d26575555dd4aed7ac185bb06e"
     },
-    "length": 203873
+    "length": 299022
    },
    "bases/network.jsonl.gz": {
     "hashes": {
-     "sha256": "87d532ef0330cff9b6167d9922dea2ee7fa80260cd2b39185a02b20f3f1cd0ae"
+     "sha256": "1f093e2e337cddc0005d59996f8406accaa4a25e603eb03b0755e962e27f392b"
     },
-    "length": 15639
+    "length": 15624
    },
    "bases/yara-core.zip": {
     "hashes": {
@@ -59,6 +59,6 @@
     "length": 3931826
    }
   },
-  "version": 4
+  "version": 6
  }
 }
