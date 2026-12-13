@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a",
-   "sig": "342b33fa7545fe123652bbcc79809d462dec0689eb774dab86794474cc8def1d9c333a3a177f2bd6c336cad7c69b9e249ca40b5d97b0ade2df379384c1eb8705"
+   "sig": "4ac2c434fe6aeb5dc35c2464afaaad028e3edb8f5c0d4ab919fce4fc8ddc3e17a5dc4b97c188310005ebab521b4300c459d0a955d1135149c445ccf4fca35d0e"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2026-12-19T05:58:01Z",
+  "expires": "2026-12-20T13:36:23Z",
   "spec_version": "1.0.31",
   "targets": {
    "bases/certs.tsv.gz": {
@@ -30,35 +30,35 @@
    },
    "bases/hashes-new.tsv.gz": {
     "hashes": {
-     "sha256": "badcabfa5ab0da56cda702eaaafb94ee1795d6b77920dd73b0e2f15fd171601d"
+     "sha256": "63a49cdd5bbc9202a14be1c4be887089e286489df1bb3b7e97c51f497b3bfdd6"
     },
-    "length": 332668
+    "length": 414868
    },
    "bases/network.jsonl.gz": {
     "hashes": {
-     "sha256": "1f093e2e337cddc0005d59996f8406accaa4a25e603eb03b0755e962e27f392b"
+     "sha256": "8b45b7be1d4a8fa43a227816879eb679c09290017ab8eaf53af3b147ff204bea"
     },
-    "length": 15624
+    "length": 15618
    },
    "bases/yara-core.zip": {
     "hashes": {
-     "sha256": "edcf7089d95c724bd878dd67f8465989ef081757ccf521e7138db6ec0fabd871"
+     "sha256": "798f55f48546b5ee37d05b5b848ac875260d4aabb245b4b1f02976df52f337a2"
     },
-    "length": 1733965
+    "length": 1738534
    },
    "bases/yara-extended.zip": {
     "hashes": {
-     "sha256": "ed514270a34a3f17185de6a3df59ea53a5ea813b93b19a368996db5c1bb75c0b"
+     "sha256": "2b54907a030bda484077e916947e879f7b876e7d5ee44952ea1ccc18db203da7"
     },
-    "length": 3584774
+    "length": 3590182
    },
    "bases/yara-full.zip": {
     "hashes": {
-     "sha256": "ece86369a161cbc127dd85717830c05d05c1cc8d1359513cfe4eb67ddf264fb0"
+     "sha256": "8caec4adb7145eaaceecb1345f733e5d53c305cdca65012676e0adb7b5078d62"
     },
-    "length": 3931826
+    "length": 3937599
    }
   },
-  "version": 7
+  "version": 9
  }
 }
