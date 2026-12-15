@@ -2,12 +2,12 @@
  "signatures": [
   {
    "keyid": "015e693fdcb80b4907f9281b5df32b430686e96a8ec17530d9827250078cda3a",
-   "sig": "4ac2c434fe6aeb5dc35c2464afaaad028e3edb8f5c0d4ab919fce4fc8ddc3e17a5dc4b97c188310005ebab521b4300c459d0a955d1135149c445ccf4fca35d0e"
+   "sig": "7f630190d2d68a5828e65a01fcd89c3025007fcd8b225dcac5ccd84854a70f743c74e7bd02a93f7e1877d5d7a182336ccdeb7da60f7ba8ada714ca820914750c"
   }
  ],
  "signed": {
   "_type": "targets",
-  "expires": "2026-12-20T13:36:23Z",
+  "expires": "2026-12-22T05:20:32Z",
   "spec_version": "1.0.31",
   "targets": {
    "bases/certs.tsv.gz": {
@@ -18,9 +18,9 @@
    },
    "bases/drivers.tsv.gz": {
     "hashes": {
-     "sha256": "abf6354f8a0db99c65ac753287a5ec200f9c97806e3b91b6bbad821ceedaa1b4"
+     "sha256": "f5564ea232172bf09d9c23fac1a4e6ebafb6e3bbb2e2e4d242d2ae5954178eed"
     },
-    "length": 249887
+    "length": 250028
    },
    "bases/hashes-full.tsv.gz": {
     "hashes": {
@@ -30,15 +30,15 @@
    },
    "bases/hashes-new.tsv.gz": {
     "hashes": {
-     "sha256": "63a49cdd5bbc9202a14be1c4be887089e286489df1bb3b7e97c51f497b3bfdd6"
+     "sha256": "04e34e143b2120a9bba87dc93b20f437c90694a9478e9c77fdca2cae9aa390e1"
     },
-    "length": 414868
+    "length": 544918
    },
    "bases/network.jsonl.gz": {
     "hashes": {
-     "sha256": "8b45b7be1d4a8fa43a227816879eb679c09290017ab8eaf53af3b147ff204bea"
+     "sha256": "1ca1bad927cff9928ac0e131b1e3b25d3455ac8b94f4257e9f9155d209947f4c"
     },
-    "length": 15618
+    "length": 15611
    },
    "bases/yara-core.zip": {
     "hashes": {
@@ -59,6 +59,6 @@
     "length": 3937599
    }
   },
-  "version": 9
+  "version": 11
  }
 }
